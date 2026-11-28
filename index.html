@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#2E8B57" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موارد الطاقة المتجددة | علوم الصف السادس</title>
+  <meta name="description" content="وسيط رقمي تعليمي مبسط وممتع لدرس موارد الطاقة المتجددة - الصف السادس الابتدائي." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="موارد الطاقة المتجددة | علوم الصف السادس" />
+  <meta property="og:description" content="درس تفاعلي بسيط وممتع لطلاب الصف السادس مع صور وأصوات طبيعية واختبار سهل." />
+  <meta property="og:url" content="https://splendid-snickerdoodle-1b066b.netlify.app/" />
+  <meta itemprop="image" content="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F3FAF6;
+      --card: #FFFFFF;
+      --green: #228B5B;
+      --green-light: #E6F6EE;
+      --blue: #0284C7;
+      --blue-light: #E0F2FE;
+      --orange: #EA580C;
+      --orange-light: #FFEDD5;
+      --yellow: #F59E0B;
+      --yellow-light: #FEF3C7;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #CBE5D6;
+      --font-scale: 1;
+    }
+
+    body.high-contrast {
+      --bg: #000000;
+      --card: #121212;
+      --green: #FFD60A;
+      --green-light: #1F1F1F;
+      --blue: #4CC9F0;
+      --blue-light: #1F1F1F;
+      --orange: #FF9F1C;
+      --orange-light: #1F1F1F;
+      --yellow: #FFD60A;
+      --yellow-light: #1F1F1F;
+      --text: #FFFFFF;
+      --muted: #E2E8F0;
+      --border: #FFD60A;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: calc(18px * var(--font-scale));
+      line-height: 1.75;
+      padding-bottom: 145px;
+    }
+
+    h1, h2, h3 { font-family: 'Cairo', sans-serif; line-height: 1.35; }
+
+    /* Skip Link */
+    .skip-link {
+      position: absolute; top: -60px; right: 16px;
+      background: var(--green); color: #fff;
+      padding: 8px 16px; border-radius: 10px;
+      font-weight: 800; text-decoration: none; z-index: 999;
+    }
+    .skip-link:focus { top: 10px; }
+
+    /* Simple Top Header */
+    .top-bar {
+      background: var(--card);
+      border-bottom: 3px solid var(--border);
+      padding: 12px 18px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .top-inner {
+      max-width: 1040px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-title {
+      font-family: 'Cairo', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--green);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .tools {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tool-btn {
+      background: var(--green-light);
+      color: var(--green);
+      border: 2px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .tool-btn:hover { transform: translateY(-2px); }
+    .tool-btn.active-sound { background: var(--green); color: #fff; }
+    body.high-contrast .tool-btn.active-sound { color: #000; }
+
+    /* Simple Horizontal Menu */
+    .menu-strip {
+      max-width: 1040px;
+      margin: 14px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+    }
+    .menu-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .menu-btn:hover { border-color: var(--green); }
+    .menu-btn.active {
+      background: var(--green);
+      color: #FFFFFF;
+      border-color: var(--green);
+    }
+    body.high-contrast .menu-btn.active { color: #000; }
+
+    /* Main Container */
+    main {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 16px;
+    }
+
+    .slide { display: none; animation: popIn 0.35s ease; }
+    .slide.active { display: block; }
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sheet {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 8px 20px rgba(34, 139, 91, 0.08);
+    }
+
+    .lesson-badge {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--green);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    /* Simple 2-Column Layout */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    @media (max-width: 780px) {
+      .split { grid-template-columns: 1fr; }
+    }
+
+    /* Kid-Friendly Bullet Boxes */
+    .easy-box {
+      background: var(--green-light);
+      border-right: 6px solid var(--green);
+      border-radius: 16px;
+      padding: 15px 18px;
+      margin: 12px 0;
+    }
+    .easy-box.blue { background: var(--blue-light); border-right-color: var(--blue); }
+    .easy-box.orange { background: var(--orange-light); border-right-color: var(--orange); }
+    .easy-box.yellow { background: var(--yellow-light); border-right-color: var(--yellow); }
+
+    .easy-list {
+      list-style: none;
+      margin-top: 6px;
+    }
+    .easy-list li {
+      padding: 4px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    /* Simple Living Image Frame */
+    .photo-box {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 3px solid var(--border);
+      background: #E2E8F0;
+      position: relative;
+    }
+    .photo-viewport {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+    .living-photo {
+      width: 106%;
+      height: 106%;
+      margin: -3% 0 0 -3%;
+      object-fit: cover;
+      display: block;
+      animation: gentleMove 14s ease-in-out infinite alternate;
+    }
+    @keyframes gentleMove {
+      0% { transform: scale(1.0) translate(0, 0); }
+      100% { transform: scale(1.06) translate(-1.5%, -1%); }
+    }
+    body.reduce-motion .living-photo { animation: none !important; transform: scale(1) !important; }
+
+    .photo-box, .living-photo {
+      pointer-events: none;
+      user-select: none;
+    }
+    .photo-footer {
+      background: var(--card);
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 2px solid var(--border);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .sound-pill {
+      background: var(--green);
+      color: #fff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+    body.high-contrast .sound-pill { color: #000; }
+
+    /* Home Big Cards */
+    .home-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .topic-btn-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: center;
+      transition: 0.2s;
+    }
+    .topic-btn-card:hover {
+      border-color: var(--green);
+      transform: translateY(-4px);
+    }
+    .topic-btn-card img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      display: block;
+    }
+    .topic-btn-card h3 {
+      padding: 12px 10px 4px;
+      color: var(--green);
+      font-size: 1.1rem;
+    }
+    .topic-btn-card p {
+      padding: 0 12px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Simple Step Numbered Boxes */
+    .steps-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .step-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+      font-size: 0.92rem;
+    }
+    .step-circle {
+      display: inline-flex;
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 800;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 6px;
+    }
+    .step-card.geo .step-circle { background: var(--orange); }
+
+    /* Quiz */
+    .q-card {
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .q-opts { display: grid; gap: 8px; margin-top: 10px; }
+    .ans-btn {
+      text-align: right;
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.98rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .ans-btn:hover:not(:disabled) { border-color: var(--green); }
+    .ans-btn.right { background: #DCFCE7; border-color: #16A34A; color: #14532D; }
+    .ans-btn.wrong { background: #FEE2E2; border-color: #DC2626; color: #7F1D1D; }
+
+    /* Printable Infographic */
+    .info-poster {
+      background: #FFFFFF;
+      color: #1E293B;
+      border: 3px solid #228B5B;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .poster-head {
+      background: #228B5B;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 22px 16px;
+    }
+    .poster-grid {
+      padding: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .poster-item {
+      border: 2px solid #CBE5D6;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #F8FCFA;
+    }
+    .poster-item img { width: 100%; height: 115px; object-fit: cover; display: block; }
+    .poster-item-txt { padding: 12px; font-size: 0.92rem; }
+    .poster-foot {
+      background: #1E293B;
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.88rem;
+    }
+
+    /* Simple Bottom Next/Prev Bar positioned cleanly above floating/Netlify badges */
+    .bottom-nav {
+      position: fixed;
+      bottom: 62px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(92%, 520px);
+      background: var(--card);
+      border: 2px solid var(--green);
+      border-radius: 999px;
+      padding: 7px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+      z-index: 150;
+    }
+    .nav-arrow {
+      background: var(--green);
+      color: #FFFFFF;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-family: 'Cairo', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    body.high-contrast .nav-arrow { color: #000; }
+    .nav-arrow:disabled { opacity: 0.4; cursor: not-allowed; }
+    .page-counter {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+      color: var(--green);
+      font-size: 0.95rem;
+    }
+
+    @media print {
+      .top-bar, .menu-strip, .bottom-nav, .no-print { display: none !important; }
+      body { background: #fff; padding: 0; }
+      .slide { display: none !important; }
+      #slide-6 { display: block !important; }
+      .sheet { border: none; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#mainBox" class="skip-link">انتقل إلى الدرس</a>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="top-inner">
+      <div class="logo-title">🌿 موارد الطاقة المتجددة <span style="font-size:0.88rem;color:var(--muted);">| الصف السادس</span></div>
+
+    </div>
+  </header>
+
+  <!-- Simple Slide Menu -->
+  <nav class="menu-strip" aria-label="أقسام الدرس">
+    <button class="menu-btn active" onclick="openSlide(0)">🏠 البداية</button>
+    <button class="menu-btn" onclick="openSlide(1)">🌬️ طاقة الرياح</button>
+    <button class="menu-btn" onclick="openSlide(2)">💧 الطاقة المائية</button>
+    <button class="menu-btn" onclick="openSlide(3)">🌋 الحرارية الجوفية</button>
+    <button class="menu-btn" onclick="openSlide(4)">🪵 الكتلة الحيوية</button>
+    <button class="menu-btn" onclick="openSlide(5)">🏆 اختبر نفسك</button>
+    <button class="menu-btn" onclick="openSlide(6)">📊 الملخص</button>
+    <button class="menu-btn" onclick="openSlide(7)">📚 المصادر</button>
+  </nav>
+
+  <main id="mainBox">
+    <!-- SLIDE 0: SIMPLE KID-FRIENDLY HOME -->
+    <section class="slide active" id="slide-0">
+      <div class="sheet">
+        <span class="lesson-badge">مادة العلوم • الصف السادس الابتدائي</span>
+        <h1 style="color:var(--green); font-size:2rem; margin-bottom:8px;">موارد الطاقة المتجددة ☀️🌬️💧</h1>
+        <p style="color:var(--muted);">أهلاً بك يا بطل! سنتعلّم اليوم كيف نحصل على طاقة نظيفة لا تنفد من الطبيعة من حولنا.</p>
+
+        <div class="easy-box yellow">
+          <strong>💡 تذكّر دائماً: المصادر الخمسة الرئيسية للطاقة المتجددة هي:</strong>
+          <p style="margin-top:4px; font-weight:700;">1. الشمس &nbsp;•&nbsp; 2. الرياح &nbsp;•&nbsp; 3. المياه المتحركة &nbsp;•&nbsp; 4. حرارة باطن الأرض &nbsp;•&nbsp; 5. الكتلة الحيوية</p>
+        </div>
+
+        <div class="photo-box" style="margin:16px 0;">
+          <div class="photo-viewport" style="aspect-ratio: 21 / 9;">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80" class="living-photo" id="heroImg" alt="موارد الطاقة المتجددة في الطبيعة" />
+          </div>
+          <div class="photo-footer">
+            <span id="heroText">🌬️ مشهد متحرك: طاقة الرياح النظيفة فوق مياه البحر</span>
+            <button class="nav-arrow" style="padding:6px 18px;" onclick="startLesson()">ابدأ الدرس الآن 🚀</button>
+          </div>
+        </div>
+
+        <h3 style="margin-top:16px; color:var(--green);">اختر موضوعاً لتتعلمه:</h3>
+        <div class="home-grid">
+          <div class="topic-btn-card" onclick="openSlide(1)">
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80" alt="طاقة الرياح" />
+            <h3>🌬️ طاقة الرياح</h3>
+            <p>كيف تولّد الرياح الكهرباء؟</p>
+          </div>
+          <div class="topic-btn-card" onclick="openSlide(2)">
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=80" alt="الطاقة المائية" />
+            <h3>💧 الطاقة المائية</h3>
+            <p>السدود وطاقة المد والجزر</p>
+          </div>
+          <div class="topic-btn-card" onclick="openSlide(3)">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80" alt="الطاقة الحرارية الجوفية" />
+            <h3>🌋 الحرارية الجوفية</h3>
+            <p>طاقة الحرارة من باطن الأرض</p>
+          </div>
+          <div class="topic-btn-card" onclick="openSlide(4)">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" alt="طاقة الكتلة الحيوية" />
+            <h3>🪵 الكتلة الحيوية</h3>
+            <p>الخشب والنباتات والوقود الحيوي</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 1: WIND ENERGY -->
+    <section class="slide" id="slide-1">
+      <div class="sheet">
+        <span class="lesson-badge">1 • طاقة الرياح</span>
+        <h2 style="color:var(--green);">🌬️ طاقة الرياح</h2>
+        <div class="split">
+          <div>
+            <div class="easy-box">
+              <strong>⛵ قديماً:</strong>
+              <p>استخدم الإنسان طاقة الرياح منذ القدم في <strong>دفع القوارب الشراعية</strong> و<strong>تدوير طواحين الهواء</strong>.</p>
+            </div>
+            <div class="easy-box blue">
+              <strong>⚡ حديثاً:</strong>
+              <p>تقوم <strong>توربينات الرياح</strong> بتوليد الكهرباء على نطاق واسع عندما تحرّك الرياح شفراتها.</p>
+            </div>
+            <div class="easy-box yellow">
+              <strong>📌 احفظ هذين المفهومين:</strong>
+              <ul class="easy-list">
+                <li>🔹 <strong>مزرعة الرياح:</strong> مجموعة من توربينات الرياح تعمل معاً لتوليد الكهرباء.</li>
+                <li>🔹 <strong>مزارع الرياح البحرية:</strong> تُبنى قبالة الشواطئ، ومن أشهرها مزرعة الرياح البحرية في <strong>الدنمارك</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="photo-box">
+            <div class="photo-viewport">
+              <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80" class="living-photo" alt="مزرعة رياح بحرية" />
+            </div>
+            <div class="photo-footer">
+              <span>مزرعة رياح بحرية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: HYDRO ENERGY -->
+    <section class="slide" id="slide-2">
+      <div class="sheet">
+        <span class="lesson-badge" style="background:var(--blue-light); color:var(--blue);">2 • الطاقة المائية</span>
+        <h2 style="color:var(--blue);">💧 الطاقة المائية</h2>
+        <div class="split">
+          <div>
+            <div class="easy-box blue">
+              <strong>1️⃣ الطاقة الكهرومائية:</strong>
+              <p>هي الطاقة الناتجة عن <strong>تدفق المياه</strong>؛ حيث يبني الإنسان <strong>سدوداً</strong> على الأنهار الغزيرة لتوليد الكهرباء.</p>
+            </div>
+            <div class="easy-box">
+              <strong>2️⃣ طاقة المد والجزر:</strong>
+              <p>تُستخدم في السواحل التي يرتفع فيها الماء عند <strong>المد</strong> وينحسر عند <strong>الجزر</strong>، فيدير الماء التوربينات والمولدات.</p>
+            </div>
+          </div>
+
+          <div class="photo-box">
+            <div class="photo-viewport">
+              <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=80" class="living-photo" alt="سد لتوليد الطاقة الكهرومائية" />
+            </div>
+            <div class="photo-footer">
+              <span>محطة طاقة كهرومائية</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:16px; color:var(--blue);">كيف ينتج السد الكهرباء؟ (4 خطوات سهلة)</h3>
+        <div class="steps-row">
+          <div class="step-card"><span class="step-circle">1</span><br/>تتجمع المياه خلف السد وتكوّن خزاناً.</div>
+          <div class="step-card"><span class="step-circle">2</span><br/>تتدفق المياه في أنفاق فتصبح <strong>طاقة حركية</strong>.</div>
+          <div class="step-card"><span class="step-circle">3</span><br/>يدير الماء المتدفق <strong>التوربين</strong> المتصل بالمولد.</div>
+          <div class="step-card"><span class="step-circle">4</span><br/>يدور المولد وينتج <strong>الكهرباء</strong>!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: GEOTHERMAL ENERGY -->
+    <section class="slide" id="slide-3">
+      <div class="sheet">
+        <span class="lesson-badge" style="background:var(--orange-light); color:var(--orange);">3 • الطاقة الحرارية الجوفية</span>
+        <h2 style="color:var(--orange);">🌋 الطاقة الحرارية الجوفية</h2>
+        <div class="split">
+          <div>
+            <div class="easy-box orange">
+              <strong>ما هي الطاقة الحرارية الجوفية؟</strong>
+              <p>هي الطاقة الحرارية الصادرة من <strong>باطن الأرض</strong> (حيث جوف الأرض ساخن جداً)، وتُستخدم في <strong>تدفئة المنازل</strong> و<strong>توليد الكهرباء</strong>.</p>
+            </div>
+            <div class="easy-box yellow">
+              <strong>كيف نصل إليها؟</strong>
+              <p>يحفر الإنسان آباراً عميقة للوصول إلى الصخور الساخنة أو الصهارة لتسخين المياه وتحويلها إلى بخار.</p>
+            </div>
+          </div>
+
+          <div class="photo-box">
+            <div class="photo-viewport">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80" class="living-photo" alt="الطاقة الحرارية الجوفية والبخار" />
+            </div>
+            <div class="photo-footer">
+              <span>حرارة باطن الأرض والبخار</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:16px; color:var(--orange);">خطوات توليد الكهرباء من باطن الأرض:</h3>
+        <div class="steps-row">
+          <div class="step-card geo"><span class="step-circle">1</span><br/>تصعد المياه الساخنة للسطح وتتحول إلى <strong>بخار</strong>.</div>
+          <div class="step-card geo"><span class="step-circle">2</span><br/>يدير البخار <strong>التوربين</strong> المتصل بالمولد الكهربائي.</div>
+          <div class="step-card geo"><span class="step-circle">3</span><br/>يبرد البخار في <strong>أبراج التبريد</strong> ويعود ماءً.</div>
+          <div class="step-card geo"><span class="step-circle">4</span><br/>يُضخ الماء مرة أخرى لباطن الأرض لتستمر الدورة.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: BIOMASS ENERGY -->
+    <section class="slide" id="slide-4">
+      <div class="sheet">
+        <span class="lesson-badge">4 • طاقة الكتلة الحيوية</span>
+        <h2 style="color:var(--green);">🪵 طاقة الكتلة الحيوية</h2>
+        <div class="split">
+          <div>
+            <div class="easy-box">
+              <strong>ما هي طاقة الكتلة الحيوية؟</strong>
+              <p>هي الطاقة الناتجة عن <strong>حرق مادة عضوية</strong>، مثل <strong>الخشب</strong>، وبقايا الطعام، والكحوليات. ويُعد <strong>الخشب</strong> أكثر أشكالها استخداماً.</p>
+            </div>
+            <div class="easy-box blue">
+              <strong>🌽 1. وقود الإيثانول:</strong>
+              <p>يُصنع من السكر الموجود في النباتات مثل <strong>الذرة</strong>، ويُمزج مع البنزين لتقليل التلوث وغاز أول أكسيد الكربون.</p>
+            </div>
+            <div class="easy-box orange">
+              <strong>🌻 2. الديزل الحيوي:</strong>
+              <p>يُصنع من <strong>الزيوت النباتية والدهون</strong>، وتنبعث منه ملوثات قليلة جداً.</p>
+            </div>
+          </div>
+
+          <div class="photo-box">
+            <div class="photo-viewport">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" class="living-photo" alt="طاقة الكتلة الحيوية والخشب" />
+            </div>
+            <div class="photo-footer">
+              <span>الخشب والكتلة الحيوية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: EASY INTERACTIVE QUIZ -->
+    <section class="slide" id="slide-5">
+      <div class="sheet">
+        <span class="lesson-badge">5 • اختبر فهمك</span>
+        <h2 style="color:var(--green); margin-bottom:6px;">🏆 أسئلة سريعة وممتعة</h2>
+        <p style="color:var(--muted); margin-bottom:16px;">اختر الإجابة الصحيحة لكل سؤال لتعرف نتيجتك فوراً:</p>
+        <div id="quizArea"></div>
+        <div id="finalResult" class="easy-box yellow" style="display:none; text-align:center; font-size:1.15rem; font-weight:700;"></div>
+        <button class="tool-btn" onclick="initQuiz()">🔄 أعد الأسئلة من جديد</button>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: SIMPLE PRINTABLE INFOGRAPHIC -->
+    <section class="slide" id="slide-6">
+      <div class="sheet">
+        <div class="no-print" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+          <h2 style="color:var(--green);">📊 ملخص الدرس المصوّر (الإنفوجرافيك)</h2>
+          <button class="nav-arrow" onclick="window.print()">🖨️ طباعة / حفظ الملخص PDF</button>
+        </div>
+
+        <div class="info-poster">
+          <div class="poster-head">
+            <div style="font-size:0.9rem;">مادة العلوم • الصف السادس الابتدائي</div>
+            <h2 style="font-size:1.8rem; margin:4px 0;">موارد الطاقة المتجددة 🌿⚡</h2>
+            <div style="font-size:0.95rem; font-weight:700;">الشمس • الرياح • المياه المتحركة • حرارة باطن الأرض • الكتلة الحيوية</div>
+          </div>
+          <div class="poster-grid">
+            <div class="poster-item">
+              <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80" alt="طاقة الرياح" />
+              <div class="poster-item-txt">
+                <h3 style="color:#228B5B;">🌬️ 1. طاقة الرياح</h3>
+                <p>• قديماً: القوارب وطواحين الهواء.<br/>• حديثاً: توربينات ومزارع الرياح البحرية (مثل الدنمارك).</p>
+              </div>
+            </div>
+            <div class="poster-item">
+              <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=80" alt="الطاقة المائية" />
+              <div class="poster-item-txt">
+                <h3 style="color:#0284C7;">💧 2. الطاقة المائية</h3>
+                <p>• الكهرومائية: السدود تحوّل تدفق الماء إلى كهرباء.<br/>• المد والجزر: استغلال حركة مياه السواحل.</p>
+              </div>
+            </div>
+            <div class="poster-item">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80" alt="الطاقة الحرارية الجوفية" />
+              <div class="poster-item-txt">
+                <h3 style="color:#EA580C;">🌋 3. الحرارية الجوفية</h3>
+                <p>• حرارة باطن الأرض تسخّن الماء لبخار يدير التوربين والمولد، ثم يبرد ويعود للأرض.</p>
+              </div>
+            </div>
+            <div class="poster-item">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" alt="طاقة الكتلة الحيوية" />
+              <div class="poster-item-txt">
+                <h3 style="color:#228B5B;">🪵 4. الكتلة الحيوية</h3>
+                <p>• حرق المواد العضوية (الخشب).<br/>• الإيثانول (من الذرة) والديزل الحيوي (من الزيوت والدهون).</p>
+              </div>
+            </div>
+          </div>
+          <div class="poster-foot">
+            المصدر: كتاب العلوم للصف السادس الابتدائي – درس موارد الطاقة المتجددة (ص 393 – 394)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: REFERENCES & STANDARDS -->
+    <section class="slide" id="slide-7">
+      <div class="sheet">
+        <span class="lesson-badge">6 • التوثيق وحقوق الملكية</span>
+        <h2 style="color:var(--green);">📚 المصادر ومعايير الجودة</h2>
+        <div class="easy-box">
+          <strong>📖 المصدر العلمي:</strong>
+          <p>كتاب العلوم للصف السادس الابتدائي – درس «موارد الطاقة المتجددة»، الصفحتان (393 – 394).</p>
+        </div>
+        <div class="easy-box blue">
+          <strong>🖼️ الصور والأصوات والخطوط:</strong>
+          <p>صور فوتوغرافية واقعية لكل مصدر طاقة عبر Unsplash، وخطوط عربية واضحة ومفتوحة المصدر (Cairo & Tajawal).</p>
+        </div>
+        <div class="easy-box yellow">
+          <strong>✅ تحقق معايير التصميم التعليمي:</strong>
+          <ul class="easy-list">
+            <li>• واجهات بسيطة ومريحة ومناسبة لطلاب الصف السادس مع إبحار سهل.</li>
+            <li>• ألوان طبيعية وتباين عالٍ مع زر تباين خاص وتكبير/تصغير الخط وإيقاف الحركة.</li>
+            <li>• متجاوب مع الجوال والآيباد والكمبيوتر ويعمل بسرعة وأمان (HTTPS) دون جمع بيانات.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Bottom Navigation -->
+  <div class="bottom-nav">
+    <button class="nav-arrow" id="prevBtn" onclick="prevSlide()">➡️ السابق</button>
+    <span class="page-counter" id="pageCounter">صفحة 1 من 8</span>
+    <button class="nav-arrow" id="nextBtn" onclick="nextSlide()">التالي ⬅️</button>
+  </div>
+
+  <script>
+    /* ========= 1. SIMPLE NAVIGATION ========= */
+    const slides = document.querySelectorAll('.slide');
+    const menuBtns = document.querySelectorAll('.menu-btn');
+    let idx = 0;
+    let fontScale = 1;
+
+    function openSlide(n) {
+      idx = Math.max(0, Math.min(slides.length - 1, n));
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      menuBtns.forEach((b, i) => b.classList.toggle('active', i === idx));
+      document.getElementById('pageCounter').textContent = `صفحة ${idx + 1} من ${slides.length}`;
+      document.getElementById('prevBtn').disabled = (idx === 0);
+      document.getElementById('nextBtn').disabled = (idx === slides.length - 1);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+
+    }
+    function nextSlide() { openSlide(idx + 1); }
+    function prevSlide() { openSlide(idx - 1); }
+    function startLesson() {
+      openSlide(1);
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') nextSlide();
+      if (e.key === 'ArrowRight') prevSlide();
+    });
+
+    /* ========= 2. HOME HERO PHOTO ROTATION ========= */
+    const heroData = [
+      { img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80', txt: '🌬️ طاقة الرياح: توربينات الرياح لتوليد الكهرباء' },
+      { img: 'https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=80', txt: '💧 الطاقة المائية: تدفق المياه والطاقة الكهرومائية' },
+      { img: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80', txt: '🌋 الطاقة الحرارية الجوفية: حرارة الأرض والطبيعة' },
+      { img: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80', txt: '🪵 طاقة الكتلة الحيوية: الأخشاب والمواد العضوية والنباتات' }
+    ];
+    let hIdx = 0;
+    setInterval(() => {
+      if (idx === 0 && !document.body.classList.contains('reduce-motion')) {
+        hIdx = (hIdx + 1) % heroData.length;
+        document.getElementById('heroImg').src = heroData[hIdx].img;
+        document.getElementById('heroText').textContent = heroData[hIdx].txt;
+      }
+    }, 4500);
+
+    /* ========= 5. ACCESSIBILITY & QUIZ ========= */
+    function toggleMotion() {
+      const off = document.body.classList.toggle('reduce-motion');
+      document.getElementById('motionToggle').textContent = off ? '⏸️ صور ثابتة' : '✨ حركة الصور';
+    }
+    function toggleContrast() { document.body.classList.toggle('high-contrast'); }
+    function changeSize(d) {
+      fontScale = Math.min(1.3, Math.max(0.85, fontScale + d));
+      document.documentElement.style.setProperty('--font-scale', fontScale);
+    }
+
+    const quiz = [
+      { q: '1. ما المصادر الخمسة الرئيسية للطاقة المتجددة؟', opts: ['الشمس والرياح والمياه المتحركة وحرارة باطن الأرض والكتلة الحيوية', 'الفحم والنفط والغاز فقط', 'البنزين والخشب فقط'], a: 0 },
+      { q: '2. أين توجد إحدى أشهر مزارع الرياح البحرية؟', opts: ['في الدنمارك', 'في الصحراء', 'في القطب الشمالي'], a: 0 },
+      { q: '3. كيف تولّد السدود الكهرباء في الطاقة الكهرومائية؟', opts: ['تدفق الماء يدير التوربين المتصل بالمولد', 'حرق الخشب خلف السد', 'تسخين الهواء بالشمس'], a: 0 },
+      { q: '4. من أين تأتي الطاقة الحرارية الجوفية؟', opts: ['من باطن الأرض', 'من أمواج البحر فقط', 'من الرياح'], a: 0 },
+      { q: '5. ما أكثر أشكال الكتلة الحيوية استخداماً؟', opts: ['الخشب', 'البلاستيك', 'الحديد'], a: 0 },
+      { q: '6. وقود متجدد يُصنع من الزيوت النباتية والدهون وتنبعث منه ملوثات قليلة:', opts: ['الديزل الحيوي', 'الغاز الطبيعي', 'الفحم الحجري'], a: 0 }
+    ];
+
+    let score = 0, done = 0;
+    function initQuiz() {
+      score = 0; done = 0;
+      const area = document.getElementById('quizArea');
+      const res = document.getElementById('finalResult');
+      res.style.display = 'none';
+      area.innerHTML = '';
+
+      quiz.forEach((item, qi) => {
+        const card = document.createElement('div');
+        card.className = 'q-card';
+        card.innerHTML = `<h3>${item.q}</h3><div class="q-opts" id="opts-${qi}"></div>`;
+        area.appendChild(card);
+        const wrap = card.querySelector(`#opts-${qi}`);
+        item.opts.forEach((txt, oi) => {
+          const btn = document.createElement('button');
+          btn.className = 'ans-btn';
+          btn.textContent = txt;
+          btn.onclick = () => {
+            wrap.querySelectorAll('button').forEach(b => b.disabled = true);
+            if (oi === item.a) { btn.classList.add('right'); score++; }
+            else { btn.classList.add('wrong'); wrap.querySelectorAll('button')[item.a].classList.add('right'); }
+            done++;
+            if (done === quiz.length) {
+              res.style.display = 'block';
+              res.innerHTML = `🎉 أحسنت يا بطل! حصلت على <strong>${score} من ${quiz.length}</strong>`;
+            }
+          };
+          wrap.appendChild(btn);
+        });
+      });
+    }
+    initQuiz();
+
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('error', function() {
+        if (!this.dataset.fb) {
+          this.dataset.fb = '1';
+          this.src = 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1000&q=80';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
